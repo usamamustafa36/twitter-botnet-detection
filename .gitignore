@@ -1,0 +1,22 @@
+# Personal thesis documents
+*.docx
+*.pptx
+*.~lock.*
+*.zip
+*.odt
+fwdthesisscancopies*/
+sir khawar*
+th1*
+thesis*
+Proposal*
+Multi-Modal Twitter*
+Social Media Botnet Detection*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
